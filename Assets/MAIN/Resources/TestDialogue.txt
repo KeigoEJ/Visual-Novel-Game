@@ -1,0 +1,13 @@
+Waguri "Heyy, honey!" list(items -f long), playSong("Intro Song" -v 1)
+
+setScene("Cafe" -s 5.5)
+
+World "Hello, \"Quote Here\" right back at you!"
+
+narrator "There you go the sweet story of yours is begin 'Romance ofc' arc 1." PlaySong(End, -p 0.5), list(players), saveGame(1 -g all -f simple)
+
+Waguri "Soo how are you??... i heard you had a lot of task so i came here to ehm... help you hehe... ohh i even bring your favourite drink too!, soo how is it?!"
+
+"Ohh i bring some of my book too hehe soo sorry if its bothering you, babe..."
+
+"But dont worry!... i can handle it, just let me know if you need help okay!"
